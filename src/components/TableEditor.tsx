@@ -43,6 +43,7 @@ export interface TableEditorProps {
   uniqueFields?: string[]; // Fields that should be unique
 }
 
+// LibrarianDashboard supplies columns, rows and callbacks so the same editor can handle several tables.
 export function TableEditor({
   title,
   columns,

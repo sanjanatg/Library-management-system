@@ -37,6 +37,7 @@ export function IssueBookForm() {
     setBooks(data || []);
   };
 
+  // Submit creates an ISSUE record, then updates BOOK availability and reloads the selection list.
   const handleIssue = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedStudent || !selectedBook) {

@@ -7,6 +7,7 @@ type Options = {
   onChange: () => void;
 };
 
+// Optional subscription hook for table changes. Cleanup removes the channel when dependencies change.
 export function useRealtime({ table, schema = 'public', onChange }: Options) {
   useEffect(() => {
     const channel = supabase

@@ -1,3 +1,4 @@
+/* Tailwind utilities used across pages resolve theme colors from the variables below and tailwind.config.ts. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

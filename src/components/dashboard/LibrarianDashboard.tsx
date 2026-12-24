@@ -32,6 +32,7 @@ export function LibrarianDashboard() {
     }
   }, [refreshTrigger]);
 
+  // Load summary counts and table data for the dashboard; TableEditor receives the edit callbacks below.
   const fetchLibrarianData = async () => {
     setLoading(true);
     try {

@@ -60,6 +60,7 @@ export default function Fines() {
     }
   };
 
+  // Reflect payment in the table immediately, then reload from Supabase if the update fails.
   const handlePayFine = async (fineId: number) => {
     try {
       // Update local state immediately for instant UI feedback

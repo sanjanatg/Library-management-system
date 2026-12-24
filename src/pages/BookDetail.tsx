@@ -34,6 +34,7 @@ interface IssueHistory {
 }
 
 export default function BookDetail() {
+  // The catalog passes Book_ID in the URL; useParams supplies it for the book and issue-history queries below.
   const { id } = useParams();
   const navigate = useNavigate();
   const [book, setBook] = useState<BookDetail | null>(null);

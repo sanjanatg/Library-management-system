@@ -14,6 +14,7 @@ export default function Reports() {
     fetchReports();
   }, []);
 
+  // Aggregate ISSUE, STUDENT and FINE records into the counts displayed below.
   const fetchReports = async () => {
     try {
       // Most popular books

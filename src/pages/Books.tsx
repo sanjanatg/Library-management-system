@@ -29,6 +29,7 @@ export default function Books() {
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
 
+  // Load the catalog on mount. Selecting Details opens BookDetail through the /books/:id route.
   useEffect(() => {
     fetchBooks();
   }, []);
@@ -54,6 +55,7 @@ export default function Books() {
     }
   };
 
+  // A new search supersedes the previous request; cleanup prevents stale results replacing newer ones.
   useEffect(() => {
     if (!searchTerm.trim()) {
       setSearchResults(null);

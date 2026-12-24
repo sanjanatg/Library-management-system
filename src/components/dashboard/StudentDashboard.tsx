@@ -1,4 +1,5 @@
-import { useEffect, useState, useRef } from 'react';
+cd libmanage-react-main
+git statusimport { useEffect, useState, useRef } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { useAuth } from '@/contexts/AuthContext';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -27,6 +28,7 @@ export function StudentDashboard() {
     }
   }, [userId]);
 
+  // ISSUE rows provide the current loans; their IDs link to FINE rows for the dashboard totals.
   const fetchStudentData = async () => {
     if (!userId) return;
 

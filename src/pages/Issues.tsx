@@ -5,6 +5,7 @@ import { IssueBookForm } from '@/components/issues/IssueBookForm';
 import { ReturnBookForm } from '@/components/issues/ReturnBookForm';
 import { ActiveIssues } from '@/components/issues/ActiveIssues';
 
+// The tabs compose ActiveIssues, IssueBookForm and ReturnBookForm into one page.
 export default function Issues() {
   return (
     <MainLayout>

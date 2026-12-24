@@ -29,6 +29,7 @@ export function ReturnBookForm() {
     setActiveIssues(data || []);
   };
 
+  // The return form uses this daily rate for its preview and for the FINE record on submission.
   const calculateFine = (dueDate: string) => {
     const today = new Date();
     const due = new Date(dueDate);
@@ -41,6 +42,7 @@ export function ReturnBookForm() {
     return 0;
   };
 
+  // Returning updates ISSUE and BOOK, then creates a FINE when the due date has passed.
   const handleReturn = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedIssue) {

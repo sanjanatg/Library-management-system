@@ -9,6 +9,7 @@ export type Book = {
   Available_Copies: number;
 };
 
+// Reusable BOOK queries live here. Books.tsx currently also performs its own catalog queries.
 export async function createBook(payload: Book) {
   return await supabase.from('BOOK').insert([payload]).select().single();
 }

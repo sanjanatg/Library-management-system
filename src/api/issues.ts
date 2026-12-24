@@ -11,6 +11,7 @@ export type Issue = {
   Renewal_Count: number;
 };
 
+// These helpers wrap ISSUE operations; the issue and return forms also call Supabase directly.
 export async function createIssue(payload: Issue) {
   return await supabase.from('ISSUE').insert([payload]).select().single();
 }

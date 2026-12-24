@@ -1,4 +1,5 @@
 import * as React from "react";
+// Shared chart primitives for Recharts; import this wrapper when adding a chart to a page.
 import * as RechartsPrimitive from "recharts";
 
 import { cn } from "@/lib/utils";

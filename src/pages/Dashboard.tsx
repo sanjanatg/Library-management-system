@@ -4,6 +4,7 @@ import { StudentDashboard } from '@/components/dashboard/StudentDashboard';
 import { LibrarianDashboard } from '@/components/dashboard/LibrarianDashboard';
 
 export default function Dashboard() {
+  // AuthContext supplies the current role to both MainLayout and the dashboard views.
   const { userRole } = useAuth();
 
   return (
